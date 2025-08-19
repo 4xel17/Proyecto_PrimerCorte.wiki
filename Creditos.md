@@ -1,2 +1,2 @@
-Axel Bedoya
-Sara Zuluaga 
+- Axel Bedoya
+- Sara Zuluaga 
