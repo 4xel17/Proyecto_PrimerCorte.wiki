@@ -10,6 +10,9 @@ Cada clase tiene una única responsabilidad:
 ### O — Open/Closed
 El sistema es extensible sin modificar código existente.  
  
+### L — Liskov Substitution
+Cliente y Artesano pueden usarse como Usuario sin romper el código.
+ 
 
 ---
 
