@@ -22,6 +22,6 @@ Cliente y Artesano pueden usarse como Usuario sin romper el código.
 - Garantiza que solo exista **una instancia central de inventario**.  
 - ✅ **Justificación:** evita duplicidad de información y asegura consistencia en pedidos.  
 
-### 🏗️ Template Method — *(potencial en Usuario)*
+### 🏗️ Template Method — *(Usuario)*
 - `Usuario` define una **estructura común** para que `Cliente` y `Artesano` hereden comportamientos.  
 - ✅ **Justificación:** facilita extender con nuevos tipos de usuarios sin alterar el código base.  
